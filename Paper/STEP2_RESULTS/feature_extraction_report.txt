@@ -1,0 +1,82 @@
+PLANT FEATURE EXTRACTION SUMMARY REPORT
+==================================================
+
+Total images processed: 57
+Total features extracted: 108
+Genotypes: R1, R2
+Number of plants: 10
+Degrees captured: [0, 120, 240]
+Images per plant: 5.7
+
+IMAGE DISTRIBUTION:
+------------------------------
+degree    0    120  240
+genotype               
+R1         10   10    9
+R2          9    9   10
+
+FEATURE COMPLETENESS:
+------------------------------
+area: 100.0%
+height: 100.0%
+width: 100.0%
+convex_hull_area: 100.0%
+perimeter: 100.0%
+aspect_ratio: 100.0%
+form_factor: 100.0%
+roundness: 100.0%
+compactness: 100.0%
+solidity: 100.0%
+convexity: 100.0%
+circularity: 100.0%
+rectangularity: 100.0%
+elongation: 100.0%
+extent: 100.0%
+bounding_box_area: 100.0%
+hull_perimeter: 100.0%
+greenness_index: 100.0%
+mean_green: 100.0%
+std_green: 100.0%
+
+SUMMARY BY GENOTYPE:
+------------------------------
+
+AREA:
+          count           mean            std
+genotype                                     
+R1           29  160603.827586  149944.447037
+R2           28  122300.857143   77531.676429
+
+HEIGHT:
+          count        mean         std
+genotype                               
+R1           29  604.620690  289.899541
+R2           28  504.178571  170.061003
+
+WIDTH:
+          count        mean         std
+genotype                               
+R1           29  833.758621  354.033458
+R2           28  780.428571  204.263162
+
+LEAF_COUNT:
+          count      mean       std
+genotype                           
+R1           29  4.413793  2.639227
+R2           28  3.428571  2.544836
+
+GREENNESS_INDEX:
+          count      mean       std
+genotype                           
+R1           29  0.210086  0.066639
+R2           28  0.216182  0.067529
+
+FEATURE CATEGORIES:
+------------------------------
+Morphological: 5 features
+Shape: 4 features
+Color: 3 features
+Texture: 3 features
+Leaf Count: 3 features
+Skeleton: 3 features
+Geometric: 3 features
